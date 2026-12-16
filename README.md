@@ -26,7 +26,11 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+<img width="1470" height="757" alt="image" src="https://github.com/user-attachments/assets/275ef064-890c-44d1-bfed-9cf70838507f" />
+
 # Output:
+<img width="1470" height="757" alt="image" src="https://github.com/user-attachments/assets/49362df0-c243-42f9-81b1-03cf8b1d0600" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
