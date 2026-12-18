@@ -61,7 +61,12 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+<img width="1849" height="629" alt="exp 1(2)" src="https://github.com/user-attachments/assets/6014e846-8374-4e5a-b93b-4111854284fe" />
+
+
 # Output:
+<img width="1849" height="629" alt="exp 1(2)" src="https://github.com/user-attachments/assets/4414efbb-f8ed-4aa5-866a-fe281cac223e" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -85,8 +90,13 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+<img width="1857" height="633" alt="exp1(3)" src="https://github.com/user-attachments/assets/acc3f2f4-0aee-48a2-8f75-caa5ccef1db7" />
+
 # Output:
+<img width="1857" height="633" alt="exp1(3)" src="https://github.com/user-attachments/assets/bd5913aa-0157-4925-91aa-05629562bfbe" />
+
 # Result: 
+Thus, the program was implemented and executed successfully, and the required output was obtained.
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
@@ -124,7 +134,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+<img width="1231" height="723" alt="exp1 (4)" src="https://github.com/user-attachments/assets/58749347-0afa-41fd-b90e-1f71fb4ff120" />
+
 # Output:
+<img width="1231" height="723" alt="exp1 (4)" src="https://github.com/user-attachments/assets/f5c5828e-a0aa-45f8-acd2-7a2b09467caa" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -169,7 +183,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+<img width="1866" height="660" alt="exp1(5)" src="https://github.com/user-attachments/assets/d4062286-6ca9-437c-a291-a5093cce4450" />
+
 # Output:
+<img width="1866" height="660" alt="exp1(5)" src="https://github.com/user-attachments/assets/da412257-8932-497d-8b2f-08ec32542b9e" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
